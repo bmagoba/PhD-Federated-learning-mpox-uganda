@@ -1,0 +1,6 @@
+#,Research Question,Population,Intervention,Comparative/Control,Outcome,Time
+1,"How can heterogeneous Mpox and other epidemic-prone data streams in Uganda be identified, mapped and structured to support harmonized, privacy-preserving analytics?","All Mpox and other epidemic-prone disease–related data assets generated within the national health information ecosystem of Uganda, including surveillance systems, laboratory reporting, clinical records, DHIS2-based routine data, registries, and ancillary administrative or research datasets, across national and sub-national levels.","The application of a systematic data discovery, characterization, and structuring framework combining:
+-  metadata-driven data asset inventory and ownership mapping,
+- formal harmonisation to common data models and standard vocabularies, and
+privacy-preserving analytical architectures (e.g. federated or distributed analytics, pseudonymisation, governance-by-design),
+designed to enable interoperable, multi-source analytical reuse without centralising identifiable data.",,,
