@@ -1,11 +1,11 @@
-The Presentation of my PhD...
+### The Presentation of my PhD
 This is my PhD progress structure from inception to viva, conducted from October 2025 to December 2028 at the University of Rwanda and Uganda National Institute of Public Health; https://uniph.go.ug supported by the BRIDGE NETWORK; https://cordis.europa.eu/project/id/101145734
 
 My research is about Federated learning on harmonized Mpox and other epidemic-prone diseases in Uganda health systems. 
 
 Current Status: Writing Research Protocol and Proposal
 
-Structure...
+### Structure
 Living versions: PhD Framework - Research Topics and Sub-topics https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/commit/fdcc56becb67f929c3021359ab338c181d513ad7 - Subject to ongoing changes and updates
 
 Submitted versions:
