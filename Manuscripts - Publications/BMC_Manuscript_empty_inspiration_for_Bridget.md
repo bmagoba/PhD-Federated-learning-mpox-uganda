@@ -105,10 +105,10 @@ Results to Date
 
 Figure 1 and Figure 2 summarize the causal gaps and the pathway to impact. These visuals derive from the PhD plan table and were programmatically generated from the uploaded HTML content.
 
-[Problem Tree figure placeholder]
+Figures/Problem Tree.png
 
 
-
+Figures/Theory of Change.png
 
 
 
