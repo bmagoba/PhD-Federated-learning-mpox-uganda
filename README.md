@@ -12,3 +12,17 @@ Submitted versions:
 
 Final versions after corrections:
 
+
+### Important Reference documents
+PhD Plan - Year one
+Research Protocol
+OHDSI book: https://ohdsi.github.io/TheBookOfOhdsi/
+EHDEN reading materials: https://academy.ehden.eu/my/
+
+Proposal Contents:
+* Chapter One: Introduction
+* Chapter Two: Literature Review
+* Chapter Three: Methodology
+* Chapter Four: Workplan and Budget
+
+

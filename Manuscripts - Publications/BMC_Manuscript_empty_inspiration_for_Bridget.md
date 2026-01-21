@@ -22,7 +22,7 @@ Corresponding author
 
 Bridget Magoba – PhD Fellow in the BRIDGE NETWORK project. Cell: +256703260439, Email: bridget.magoba@gmail.com
 
-Abstract
+### Abstract
 
 Background: Epidemic-prone diseases such as Mpox and hemorrhagic fevers require timely, privacy-preserving analytics across siloed data sources. In Uganda, heterogeneous disease surveillance, clinical, and laboratory data constrain early warning and public health planning.
 Methods: We present the study design and rationale for a federated learning (FL) program built on OMOP Common Data Model (CDM) harmonization and OHDSI tooling. The program comprises: (i) data mapping and Extract, Load, and Transform (ETL) to OMOP-CDM using (WhiteRabbit, Rabbit-In-A-Hat, Usagi tools), (ii) design of privacy-preserving recurrent models trained locally and aggregated securely (secure aggregation, differential privacy), (iii) evaluation against centralized baselines using open FL frameworks (Vantage6, Flower, TensorFlow Federated), and (iv) implementation research focused on usability and adoption with public health teams on real Mpox data.
@@ -35,93 +35,61 @@ OMOP Common Data Model; OHDSI; BRIDGE Network; Uganda; Mpox; Disease surveillanc
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Background
+### Background
 
 Background: Routine surveillance, laboratory, clinical, and outbreak data in Uganda are distributed across systems with variable interoperability and quality. Similarly, the vast volumes of data routinely collected have raised critical concerns, including data privacy issues, inadequate infrastructure, and fragmented systems such as the eIDSR and Go. Data, OPENMRS, Laboratory Results Dispatch System, paper-based registers, and others [1], [2], [3].  Consequently, inadequate governance structures, resistance to the use of Information and Communication Technology (ICT) systems, and limited skills were reported by Andrew E. A. et al. [4], [5], [6]. This fragmentation leads to asymmetric data access, poor data quality, limited real-time analytics, duplication of effort, and data exposure, thereby undermining health authorities' capacity to make informed public health decisions [6]. 
 
 Literature Review: Nevertheless, prior work in Africa demonstrates the feasibility of harmonizing multi-source health data to the OMOP CDM and enabling federated analytics without centralizing patient-level data, as in the LAISDAR network in Rwanda [7], [8]. The project leveraged the Observational Health Data Sciences and Informatics (OHDSI) initiative to harmonize data across fifteen hospitals in different locations [9]. Building on these precedents and OHDSI/EHDEN best practices, we target Mpox and hemorrhagic fevers as priority use-cases for privacy-preserving prediction and situational awareness.
 
-Objectives
+### Objectives
 
 1) Identify and characterize epidemiological disease-surveillance data and sources to form a holistic public health view; deliver an OMOP-mapped metadata catalog and sensitivity classifications; 2) Design and deploy privacy-preserving, localized recurrent neural networks (RNNs) within a federated architecture for source-specific epidemiological modeling; 3) Compare federated learning versus centralized approaches for outbreak prediction under local legal, ethical, and infrastructure constraints using standardized metrics (discrimination, calibration, privacy, and operational cost); 4) Apply and validate the end-to-end FL system in a real-world case study for Mpox and hemorrhagic fevers, including a user-facing predictive dashboard and usability evaluation with Public health teams.
 
-Methods and Study Design
+### Methods and Study Design
 
-Setting & Data Sources
+## Setting & Data Sources
 
 We will catalogue heterogeneous surveillance and clinical data streams (district reporting, laboratories, case investigations) and harmonize them to OMOP-CDM v5.4. ETL design will employ OHDSI tools (WhiteRabbit for source profiling; Rabbit-In-A-Hat for ETL specifications; Usagi for terminology mapping) with governance tagging and a living metadata catalog.
 
-Data Harmonization & Quality
+## Data Harmonization & Quality
 
 Source-to-standard concept mappings will follow OMOP vocabulary conventions; conformance and quality will be assessed using OHDSI diagnostics. Outputs include OMOP-mapped datasets per participating site and a reproducible ETL specification.
 
-Federated Modeling
+## Federated Modeling
 
 We will implement FL using open frameworks (Vantage6, Flower, TensorFlow Federated). Local RNNs for temporal outbreak signals will be trained on-site; model updates will be aggregated using secure aggregation and, where applicable, differential privacy. Comparative baselines will include centralized training on de-identified pooled data when permissible.
 
-Evaluation & Benchmarks
+## Evaluation & Benchmarks
 
 We will benchmark predictive performance (AUROC, AUPRC, calibration, and timeliness), privacy (formal guarantees or attack-surface analyses), and operations (compute time, bandwidth, administrative overhead). Usability testing with public health teams will assess the value of decision support and factors influencing adoption. We will report model cards and a risk/mitigation register.
 
-Governance, Ethics, and Security
+## Governance, Ethics, and Security
 
 Data sharing will occur in accordance with local approvals and DUA/SOPs. Privacy-preserving techniques (secure aggregation and feature minimization) and audit trails will be employed. No raw patient-level data leave sites; only model parameters or aggregate indicators are exchanged.
 
-Results to Date
+### Results to Date
 
 Figure 1 and Figure 2 summarize the causal gaps and the pathway to impact. These visuals derive from the PhD plan table and were programmatically generated from the uploaded HTML content.
 
-![Figures/Problem Tree.png](https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/blob/main/Figures/Problem%20Tree.png)
 
+![Figures/Problem Tree.png](https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/blob/main/Figures/Problem%20Tree.png)
+Figure 1: Problem Tree
 
 ![Figures/Theory of Change.png](https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/blob/main/Figures/Theory%20of%20Change.png)
+Figure 2: Theory of Change
 
 
 
 
-Discussion
+### Discussion
 
 Our approach operationalizes an OMOP-based FL stack suitable for resource-constrained public-health environments. By aligning with OHDSI/EHDEN practices and leveraging open frameworks, we anticipate earlier outbreak signals without centralizing sensitive data. Key risks include data heterogeneity, infrastructure variability, and adoption barriers; these are mitigated through standard vocabularies, phased deployment, and participatory design.
 
-Conclusion
+### Conclusion
 
 This study outlines a pragmatic pathway to deploy harmonized, federated analytics for Mpox surveillance and planning in Uganda. The methods, governance model, and evaluation plan are designed for replication in similar settings and diseases of epidemic potential.
 
-Declarations
+### Declarations
 
 Ethics approval and consent to participate
 
@@ -131,31 +99,31 @@ Consent for publication
 
 Not applicable.
 
-Funding
+### Funding
 
 This work is funded by the BRIDGE NETWORK project – Funded by the European Union under Global Health EDCTP3 (Grant N°101145734 HORIZON-JU-GH-EDCTP3-2023-01-01). Views and opinions expressed are those of the author(s) only and do not necessarily reflect those of Global EDCTP3 nor its members. Neither of the parties can be held responsible for them.
 
-Authors’ contributions
+### Authors’ contributions
 
 BB and MT contributed equally to conceptualization, study design, and drafting. LH, CMM, JCSN, PC, and CR provided methodological input, supervision, and critical revisions. All authors read and approved the final manuscript.
 
-Competing interests
+### Competing interests
 
 The authors declare that they have no competing interests.
 
-Data availability
+### Data availability
 
 Data generated or analyzed during this study will be available upon reasonable request and subject to governance and ethical approvals.
 
-Corresponding author
+### Corresponding author
 
 Bridget Magoba – PhD Fellow in BRIDGE NETWORK project. Cell: +256703260439. Email: bridget.magoba@gmail.com
 
-Acknowledgments
+### Acknowledgments
 
 We thank the Uganda National Institute of Public Health (UNIPH) and Ministry of Health, the University of Rwanda (CMHS; Center of Excellence in Data Sciences), Ghent University, edenceHealth NV, and collaborators within the BRIDGE Network. We acknowledge the OHDSI and EHDEN communities for open-source tools, documentation, and training resources.
 
-References
+### References
 
 [1]	S. Benjamin, “The Emerging Public Health Challenges of Data Access in an Era of Globalization,” the-emerging-public-health-challenges-of-data-access-in-an-era-of-globalization/. Accessed: Nov. 05, 2025. [Online]. Available: https://www.nbr.org/publication/the-emerging-public-health-challenges-of-data-access-in-an-era-of-globalization/
 
