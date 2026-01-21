@@ -14,8 +14,8 @@ Final versions after corrections:
 
 
 ### Important Reference documents
-PhD Plan - Year one
-Research Protocol
+PhD Plan - Year one: https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/blob/main/PhD%20Training%20Plan%20updated%20-%2026-11-2025.markdown
+Research Protocol: 
 OHDSI book: https://ohdsi.github.io/TheBookOfOhdsi/
 EHDEN reading materials: https://academy.ehden.eu/my/
 
