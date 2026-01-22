@@ -23,7 +23,9 @@ OHDSI book: https://ohdsi.github.io/TheBookOfOhdsi/
 EHDEN reading materials: https://academy.ehden.eu/my/
 
 Proposal Contents:
-* Chapter One: Introduction
+
+* [Chapter One: Introduction](https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/commit/7b9f99d4cd7ed9dcfbb9d932fedbe84c1d1d6be3)
+
 * Chapter Two: Literature Review
 * Chapter Three: Methodology
 * Chapter Four: Workplan and Budget
