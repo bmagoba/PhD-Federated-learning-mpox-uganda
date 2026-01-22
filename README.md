@@ -3,7 +3,7 @@ This is my PhD progress structure from inception to viva, conducted from October
 
 My research is about Federated learning on harmonized Mpox and other epidemic-prone diseases in Uganda health systems. 
 
-Current Status: Writing Research Protocol and Proposal
+Current Status: Writing Research Protocol, Proposal and Manuscript
 
 ### Structure
 Living versions: PhD Framework - Research Topics and Sub-topics https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/blob/main/PhD%20Research%20Topics%20and%20Subtopics_1st%20Draft_13.01.2026.xlsx - Subject to ongoing changes and updates
