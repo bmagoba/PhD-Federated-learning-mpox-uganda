@@ -6,7 +6,7 @@ My research is about Federated learning on harmonized Mpox and other epidemic-pr
 Current Status: Writing Research Protocol, Proposal and Manuscript
 
 ### Structure
-Living versions: PhD Framework - Research Topics and Sub-topics https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/blob/main/PhD%20Research%20Topics%20and%20Subtopics_1st%20Draft_13.01.2026.xlsx - Subject to ongoing changes and updates
+Living versions: PhD Framework - Research Topics and Sub-topics https://docs.google.com/spreadsheets/d/1m1f7xzUVkOzh_grFmTQp5fFYa6k34J4y/edit?gid=1495737408#gid=1495737408 - Subject to ongoing changes and updates
 
 Submitted versions:
 
