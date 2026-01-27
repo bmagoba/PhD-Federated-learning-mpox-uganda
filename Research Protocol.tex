@@ -16,6 +16,7 @@ To overcome the challenges of data heterogeneity, international health research 
 Therefore, this study will employ the above technologies to standardise the heterogeneous data, develop a federated learning model, and assess its performance with minimal resources. Beyond the technical aspects, the success of the federated learning implementation will be evaluated using Mpox surveillance data to assess its ability to support early case detection, strengthen disease surveillance, and facilitate a more coordinated and timely outbreak response.
 
 \textbf{1.2.	Problem Statement}
+
 Despite the increased volume and diversity of Mpox public health data sources for routine and outbreak response over the years, including hospitals, laboratories, and public and private health facilities. These data are in different formats and data types and are often stored in inaccessible systems [39]. Furthermore, the data are fragmented across institutions due to privacy concerns and weak interoperability. This fragmentation hinders timely outbreak detection and accurate modelling of transmission dynamics, leading to ineffective response management and disease surveillance [40], [41]. Consequently, the integration of FL models into fragmented, heterogeneous health systems environments in Uganda remains unclear.
 Despite the widespread use of FL models in medical and other fields, including medical imaging, cancer, cardiovascular, kidney, COVID-19, and other diseases, their application to Mpox public health data remains limited [42], [43], [44], [45].
 Also, implementation science is underutilised in FL studies, which overlooks the organisational, environmental, and behavioural determinants that hinder its sustainability [32], [35]. There is a need for a collaborative effort among stakeholders—not only experts in model development and training—but also users and capacity-building for sustainability—to achieve user acceptance, build capacity for sustainability, and improve disease predictions. 
@@ -24,27 +25,41 @@ Therefore, geographically, literature on FL model implementation remains concent
 \textbf{1.3. Goal and Objectives}
 
 \textbf{1.3.1. Main Objective}
+
 To develop and evaluate a secure, resource-efficient, and personalised federated learning framework that enhances early Mpox case detection while preserving data privacy across distributed health systems.
                   
 \textbf{1.3.2.  Specific objectives}
+
 1.	Identify and characterize epidemiological disease surveillance data and sources that form a holistic public health view.
+
 2.	To develop a privacy-preserving federated learning architecture that supports secure, cost-efficient, and decentralized modelling across heterogeneous health data sources.
+
 3.	To deploy, test and evaluate the performance on a given set of data sources in terms of providing disease insights, security, and resource use.
+
 4.	To apply and validate the federated learning system in a real-world disease surveillance context.
 
 \textbf{1.4. Research questions}
+
 1.	How can heterogeneous Mpox and other epidemic-prone data streams in Uganda be identified, mapped and structured to support harmonized, privacy-preserving analytics?
+
 2.	How can secure federated recurrent neural networks be developed to learn from harmonized Ugandan health data while preserving site-level privacy?
+
 3.	What is the comparative performance and practicality of federated learning versus centralized approaches for outbreak prediction in Uganda’s health-data landscape?
+
 4.	How can a federated, OMOP-based predictive analytics solution for Mpox and haemorrhagic fevers be deployed and adopted within routine Ugandan public-health workflows?
 
 \textbf{1.5. Hypothesis}
+
 1.	Proper ETL-driven identification and structured characterization of epidemiological data sources using OMOP CDM and OHDSI tools significantly enhance the quality and interoperability of federated learning models for public health surveillance.
+
 2.	Locally trained RNN models using harmonized data significantly enhance model performance and privacy within federated learning systems.
+
 3.	Federated aggregation of locally trained models can outperform traditional centralized models in terms of accuracy, privacy preservation, and computational efficiency.
+
 4.	Federated models using harmonized multi-source health data can improve early outbreak predictions and optimize health resource planning.
 
 \textbf{1.6. Significance of the study}
+
 This study is significant because it addresses a critical gap in public health surveillance systems in Uganda and similar low-resource settings where health data remains heterogeneous, fragmented, in silos, and not interoperable. By introducing privacy-preserving federated learning systems, the study offers transformative initiatives to build predictive models that enhance disease surveillance systems, support early case detection, guide timely public health decisions, and enable coordinated institutional responses and routine surveillance.
 From the research perspective, the study advances current knowledge in the design and implementation of federated learning in a low-resource setting. Most existing studies have been conducted in advanced technological environments with robust digital infrastructure. This study contributes to a context-appropriate model that addresses real-world problems such as heterogeneous data and systems and varying data types and formats across distributed institutions. By integrating privacy-preserving mechanisms and data standardization frameworks, the study expands the methodologies for adopting federated learning in low-resource settings.
 In practice, this research solution provides institutions with a low-cost way to collaborate on modelling and enhance disease surveillance without exposing sensitive data. Additionally, the federated learning solution facilitates compliance with patient data privacy and protection laws and policies. The personalization capability of the federated learning solution enhances early Mpox detection, supporting frontline health care workers and public health decision-makers with insights to improve decision-making and curb disease spread at the community level.
@@ -52,6 +67,7 @@ At the policy level, the privacy-preserving solution supports data privacy and r
 Overall, the study contributes to a more resilient, secure, and data-driven public health system. By enabling institutions to collaborate without compromising patient privacy, the study enhances disease surveillance and early detection of Mpox cases, thereby improving public health decision-making.
 
 \textbf{1.7. Scope of the study}
+
 The study scope will be categorized into content, geographic, and period. The study will focus on Mpox data sources, including clinical, surveillance, and laboratory data, for model design, training, and evaluation. The model focus will be on federated learning models combined with OMOP standards and the application of implementation science frameworks, with a comparison to centralized models at the evaluation stage. 
 The study will focus on data from 50% of the districts that reported cases in Uganda, engaging key stakeholders from the selected health facilities, as well as Ministry of Health stakeholders at all levels of the health system involved in Mpox clinical, surveillance, and laboratory data systems.
 Mpox data on suspected and confirmed cases for the past 2 years will be used to train the model across the local servers.
