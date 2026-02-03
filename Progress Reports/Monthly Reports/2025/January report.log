@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2026.1.22)  2 FEB 2026 17:20
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2026.1.22)  3 FEB 2026 09:58
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -120,70 +120,250 @@ Overfull \hbox (6.6751pt too wide) in paragraph at lines 34--35
  []
 
 [2]
-
-c:/Users/Anna Jammeh/Documents/GitDemoRepo/PhD-Federated-learning-mpox-uganda/Progress Reports/Monthly Reports/2025/January report.tex:57: LaTeX Error: Not allowed in LR mode.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.57 \section
-             {TASKS AND OUTPUTS}
-You've lost some text.  Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
+Overfull \hbox (115.24405pt too wide) in alignment at lines 57--64
+ [] [] [] [] 
+ []
 
 
-c:/Users/Anna Jammeh/Documents/GitDemoRepo/PhD-Federated-learning-mpox-uganda/Progress Reports/Monthly Reports/2025/January report.tex:57: LaTeX Error: Not allowed in LR mode.
+Overfull \hbox (115.24405pt too wide) in alignment at lines 64--69
+ [] [] [] [] 
+ []
 
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.57 \section
-             {TASKS AND OUTPUTS}
-You've lost some text.  Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
 
-c:/Users/Anna Jammeh/Documents/GitDemoRepo/PhD-Federated-learning-mpox-uganda/Progress Reports/Monthly Reports/2025/January report.tex:57: Missing } inserted.
-<inserted text> 
-                }
-l.57 \section
-             {TASKS AND OUTPUTS}
-I've inserted something that you may have forgotten.
-(See the <inserted text> above.)
-With luck, this will get me unwedged. But if you
-really didn't forget anything, try typing `2' now; then
-my insertion and my current dilemma will both disappear.
+Underfull \hbox (badness 2635) in paragraph at lines 71--71
+[]|\OT1/cmr/m/n/12 Characterize epi-demi-o-log-i-
+ []
 
-c:/Users/Anna Jammeh/Documents/GitDemoRepo/PhD-Federated-learning-mpox-uganda/Progress Reports/Monthly Reports/2025/January report.tex:57: Missing \cr inserted.
-<inserted text> 
-                \cr 
-l.57 \section
-             {TASKS AND OUTPUTS}
-I'm guessing that you meant to end an alignment here.
 
-c:/Users/Anna Jammeh/Documents/GitDemoRepo/PhD-Federated-learning-mpox-uganda/Progress Reports/Monthly Reports/2025/January report.tex:60: Misplaced \noalign.
-\hline ->\noalign 
-                  {\ifnum 0=`}\fi \penalty \@M \futurelet \@let@token \LT@@h...
-l.60 \hline
-           
-I expect to see \noalign only after the \cr of
-an alignment. Proceed, and I'll ignore this case.
+Underfull \hbox (badness 10000) in paragraph at lines 72--72
+[]|\OT1/cmr/m/n/12 Participate in the
+ []
 
-c:/Users/Anna Jammeh/Documents/GitDemoRepo/PhD-Federated-learning-mpox-uganda/Progress Reports/Monthly Reports/2025/January report.tex:61: Misplaced \omit.
-\multispan ->\omit 
-                   \@multispan 
-l.61 \textbf
-            {OBJECTIVE} & \textbf{TASK} & \textbf{OUTPUTS} & \textbf{STATUS} \\
-I expect to see \omit only after tab marks or the \cr of
-an alignment. Proceed, and I'll ignore this case.
 
-c:/Users/Anna Jammeh/Documents/GitDemoRepo/PhD-Federated-learning-mpox-uganda/Progress Reports/Monthly Reports/2025/January report.tex:61: Misplaced \span.
-\sp@n ->\span 
-              \omit \advance \@multicnt \m@ne 
-l.61 \textbf
-            {OBJECTIVE} & \textbf{TASK} & \textbf{OUTPUTS} & \textbf{STATUS} \\
-I can't figure out why you would want to use a tab mark
-or \cr or \span just now. If something like a right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
+Underfull \hbox (badness 5519) in paragraph at lines 73--73
+[]|\OT1/cmr/m/n/12 Networking and fa-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 73--73
+\OT1/cmr/m/n/12 mil-iar-iza-tion with
+ []
+
+
+Underfull \hbox (badness 1253) in paragraph at lines 73--73
+\OT1/cmr/m/n/12 cases of the OMOP
+ []
+
+
+Underfull \hbox (badness 1163) in paragraph at lines 78--78
+\OT1/cmr/m/n/12 WP3 monthly meet-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 79--79
+[]|\OT1/cmr/m/n/12 Drafted the data
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 79--79
+\OT1/cmr/m/n/12 shar-ing agree-ment
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 79--79
+\OT1/cmr/m/n/12 NET-WORK project
+ []
+
+
+Underfull \hbox (badness 2277) in paragraph at lines 80--81
+[]|\OT1/cmr/m/n/12 Good, await-ing
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 84--84
+[]|\OT1/cmr/m/n/12 Attend ex-tended
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 84--84
+\OT1/cmr/m/n/12 BRIDGE NET-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 84--84
+\OT1/cmr/m/n/12 WORK quar-terly
+ []
+
+
+Underfull \hbox (badness 1939) in paragraph at lines 92--93
+[]|\OT1/cmr/m/n/12 Good, a liv-ing
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--96
+[]|\OT1/cmr/m/n/12 Complete re-search
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 97--97
+[]|\OT1/cmr/m/n/12 Research pro-to-col
+ []
+
+
+Underfull \hbox (badness 3838) in paragraph at lines 97--97
+\OT1/cmr/m/n/12 com-pleted and sub-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 98--99
+[]|\OT1/cmr/m/n/12 In progress,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 98--99
+\OT1/cmr/m/n/12 await-ing pri-
+ []
+
+
+Underfull \hbox (badness 2173) in paragraph at lines 102--102
+\OT1/cmr/m/n/12 chap-ters (Chap-ter 1
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 103--103
+[]|\OT1/cmr/m/n/12 Research pro-posal
+ []
+
+
+Underfull \hbox (badness 3838) in paragraph at lines 103--103
+\OT1/cmr/m/n/12 com-pleted and sub-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 104--105
+[]|\OT1/cmr/m/n/12 In progress,
+ []
+
+
+Underfull \hbox (badness 6204) in paragraph at lines 104--105
+\OT1/cmr/m/n/12 put more em-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 104--105
+\OT1/cmr/m/n/12 pha-sis on the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 108--108
+[]|\OT1/cmr/m/n/12 Draft pro-posal
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 109--109
+[]|\OT1/cmr/m/n/12 Draft-0 manuscript
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 110--111
+[]|\OT1/cmr/m/n/12 In progress,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 110--111
+\OT1/cmr/m/n/12 in-tro-duc-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 110--111
+\OT1/cmr/m/n/12 sec-tion com-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 114--114
+[]|\OT1/cmr/m/n/12 Learn the use of
+ []
+
+
+Underfull \hbox (badness 3895) in paragraph at lines 115--115
+\OT1/cmr/m/n/12 us-ing GitHub as a
+ []
+
+
+Underfull \hbox (badness 1043) in paragraph at lines 121--121
+\OT1/cmr/m/n/12 Academy on OHDSI
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 121--121
+\OT1/cmr/m/n/12 tools and OMOP
+ []
+
+
+Underfull \hbox (badness 3838) in paragraph at lines 127--127
+\OT1/cmr/m/n/12 view search con-tent
+ []
+
+
+Underfull \hbox (badness 5161) in paragraph at lines 132--132
+[]|\OT1/cmr/m/n/12 Assess fea-si-bil-ity of
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 132--132
+\OT1/cmr/m/n/12 de-vel-op-ing a dash-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 132--132
+\OT1/cmr/m/n/12 board for pri-or-ity
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 132--132
+\OT1/cmr/m/n/12 dis-eases re-ported
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 133--133
+[]|\OT1/cmr/m/n/12 Discussion ini-ti-ated
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 133--133
+\OT1/cmr/m/n/12 with the UNIPH
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 134--135
+[]|\OT1/cmr/m/n/12 In progress,
+ []
+
+
+Overfull \hbox (115.24405pt too wide) in alignment at lines 69--137
+ [] [] [] [] 
+ []
+
+[3]
+c:/Users/Anna Jammeh/Documents/GitDemoRepo/PhD-Federated-learning-mpox-uganda/Progress Reports/Monthly Reports/2025/January report.tex:137: ignored error: Infinite glue shrinkage found in box being split [4] [5] [6] (./January report.aux)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+ ***********
+ ) 
+Here is how much of TeX's memory you used:
+ 1674 strings out of 467533
+ 25600 string characters out of 5423668
+ 459170 words of memory out of 5000000
+ 30628 multiletter control sequences out of 15000+600000
+ 630144 words of font info for 48 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 42i,7n,62p,918b,258s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb>
+Output written on "January report.pdf" (6 pages, 59334 bytes).
+PDF statistics:
+ 38 PDF objects out of 1000 (max. 8388607)
+ 23 compressed objects within 1 object stream
+ 0 named destinations out of 1000 (max. 500000)
+ 1 words of extra memory for PDF output out of 10000 (max. 10000000)
+
