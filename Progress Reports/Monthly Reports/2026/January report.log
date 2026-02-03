@@ -1,0 +1,369 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2026.1.22)  3 FEB 2026 09:58
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**"c:/Users/Anna Jammeh/Documents/GitDemoRepo/PhD-Federated-learning-mpox-uganda/Progress Reports/Monthly Reports/2025/January report.tex"
+(c:/Users/Anna Jammeh/Documents/GitDemoRepo/PhD-Federated-learning-mpox-uganda/Progress Reports/Monthly Reports/2025/January report.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+(c:/texlive/2025/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(c:/texlive/2025/texmf-dist/tex/latex/base/size12.clo
+File: size12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count275
+\c@section=\count276
+\c@subsection=\count277
+\c@subsubsection=\count278
+\c@paragraph=\count279
+\c@subparagraph=\count280
+\c@figure=\count281
+\c@table=\count282
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen148
+) (c:/texlive/2025/texmf-dist/tex/latex/tools/longtable.sty
+Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
+\LTleft=\skip51
+\LTright=\skip52
+\LTpre=\skip53
+\LTpost=\skip54
+\LTchunksize=\count283
+\LTcapwidth=\dimen149
+\LT@head=\box53
+\LT@firsthead=\box54
+\LT@foot=\box55
+\LT@lastfoot=\box56
+\LT@gbox=\box57
+\LT@cols=\count284
+\LT@rows=\count285
+\c@LT@tables=\count286
+\c@LT@chunks=\count287
+\LT@p@ftn=\toks17
+) (c:/texlive/2025/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+ (c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+ (c:/texlive/2025/texmf-dist/tex/latex/graphics-def/pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+) (c:/texlive/2025/texmf-dist/tex/latex/graphics/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+) (c:/texlive/2025/texmf-dist/tex/latex/colortbl/colortbl.sty
+Package: colortbl 2024/10/29 v1.0k Color table columns (DPC)
+ (c:/texlive/2025/texmf-dist/tex/latex/tools/array.sty
+Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
+\col@sep=\dimen150
+\ar@mcellbox=\box58
+\extrarowheight=\dimen151
+\NC@list=\toks18
+\extratabsurround=\skip55
+\backup@length=\skip56
+\ar@cellbox=\box59
+)
+\everycr=\toks19
+\minrowclearance=\skip57
+\rownum=\count288
+) (c:/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count289
+) (./January report.aux)
+\openout1 = `"January report.aux"'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 9.
+LaTeX Font Info:    ... okay on input line 9.
+ (c:/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count290
+\scratchdimen=\dimen152
+\scratchbox=\box60
+\nofMPsegments=\count291
+\nofMParguments=\count292
+\everyMPshowfont=\toks20
+\MPscratchCnt=\count293
+\MPscratchDim=\dimen153
+\MPnumerator=\count294
+\makeMPintoPDFobject=\count295
+\everyMPtoPDFconversion=\toks21
+)
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <14.4> on input line 10.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 10.
+ [1
+
+{c:/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]
+Overfull \hbox (6.6751pt too wide) in paragraph at lines 34--35
+\OT1/cmr/m/n/12 (EMR), Dis-trict Health In-for-ma-tion Sys-tem 2(DHIS2), Go.data com-ple-mented
+ []
+
+[2]
+Overfull \hbox (115.24405pt too wide) in alignment at lines 57--64
+ [] [] [] [] 
+ []
+
+
+Overfull \hbox (115.24405pt too wide) in alignment at lines 64--69
+ [] [] [] [] 
+ []
+
+
+Underfull \hbox (badness 2635) in paragraph at lines 71--71
+[]|\OT1/cmr/m/n/12 Characterize epi-demi-o-log-i-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 72--72
+[]|\OT1/cmr/m/n/12 Participate in the
+ []
+
+
+Underfull \hbox (badness 5519) in paragraph at lines 73--73
+[]|\OT1/cmr/m/n/12 Networking and fa-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 73--73
+\OT1/cmr/m/n/12 mil-iar-iza-tion with
+ []
+
+
+Underfull \hbox (badness 1253) in paragraph at lines 73--73
+\OT1/cmr/m/n/12 cases of the OMOP
+ []
+
+
+Underfull \hbox (badness 1163) in paragraph at lines 78--78
+\OT1/cmr/m/n/12 WP3 monthly meet-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 79--79
+[]|\OT1/cmr/m/n/12 Drafted the data
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 79--79
+\OT1/cmr/m/n/12 shar-ing agree-ment
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 79--79
+\OT1/cmr/m/n/12 NET-WORK project
+ []
+
+
+Underfull \hbox (badness 2277) in paragraph at lines 80--81
+[]|\OT1/cmr/m/n/12 Good, await-ing
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 84--84
+[]|\OT1/cmr/m/n/12 Attend ex-tended
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 84--84
+\OT1/cmr/m/n/12 BRIDGE NET-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 84--84
+\OT1/cmr/m/n/12 WORK quar-terly
+ []
+
+
+Underfull \hbox (badness 1939) in paragraph at lines 92--93
+[]|\OT1/cmr/m/n/12 Good, a liv-ing
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 96--96
+[]|\OT1/cmr/m/n/12 Complete re-search
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 97--97
+[]|\OT1/cmr/m/n/12 Research pro-to-col
+ []
+
+
+Underfull \hbox (badness 3838) in paragraph at lines 97--97
+\OT1/cmr/m/n/12 com-pleted and sub-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 98--99
+[]|\OT1/cmr/m/n/12 In progress,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 98--99
+\OT1/cmr/m/n/12 await-ing pri-
+ []
+
+
+Underfull \hbox (badness 2173) in paragraph at lines 102--102
+\OT1/cmr/m/n/12 chap-ters (Chap-ter 1
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 103--103
+[]|\OT1/cmr/m/n/12 Research pro-posal
+ []
+
+
+Underfull \hbox (badness 3838) in paragraph at lines 103--103
+\OT1/cmr/m/n/12 com-pleted and sub-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 104--105
+[]|\OT1/cmr/m/n/12 In progress,
+ []
+
+
+Underfull \hbox (badness 6204) in paragraph at lines 104--105
+\OT1/cmr/m/n/12 put more em-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 104--105
+\OT1/cmr/m/n/12 pha-sis on the
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 108--108
+[]|\OT1/cmr/m/n/12 Draft pro-posal
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 109--109
+[]|\OT1/cmr/m/n/12 Draft-0 manuscript
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 110--111
+[]|\OT1/cmr/m/n/12 In progress,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 110--111
+\OT1/cmr/m/n/12 in-tro-duc-tion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 110--111
+\OT1/cmr/m/n/12 sec-tion com-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 114--114
+[]|\OT1/cmr/m/n/12 Learn the use of
+ []
+
+
+Underfull \hbox (badness 3895) in paragraph at lines 115--115
+\OT1/cmr/m/n/12 us-ing GitHub as a
+ []
+
+
+Underfull \hbox (badness 1043) in paragraph at lines 121--121
+\OT1/cmr/m/n/12 Academy on OHDSI
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 121--121
+\OT1/cmr/m/n/12 tools and OMOP
+ []
+
+
+Underfull \hbox (badness 3838) in paragraph at lines 127--127
+\OT1/cmr/m/n/12 view search con-tent
+ []
+
+
+Underfull \hbox (badness 5161) in paragraph at lines 132--132
+[]|\OT1/cmr/m/n/12 Assess fea-si-bil-ity of
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 132--132
+\OT1/cmr/m/n/12 de-vel-op-ing a dash-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 132--132
+\OT1/cmr/m/n/12 board for pri-or-ity
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 132--132
+\OT1/cmr/m/n/12 dis-eases re-ported
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 133--133
+[]|\OT1/cmr/m/n/12 Discussion ini-ti-ated
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 133--133
+\OT1/cmr/m/n/12 with the UNIPH
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 134--135
+[]|\OT1/cmr/m/n/12 In progress,
+ []
+
+
+Overfull \hbox (115.24405pt too wide) in alignment at lines 69--137
+ [] [] [] [] 
+ []
+
+[3]
+c:/Users/Anna Jammeh/Documents/GitDemoRepo/PhD-Federated-learning-mpox-uganda/Progress Reports/Monthly Reports/2025/January report.tex:137: ignored error: Infinite glue shrinkage found in box being split [4] [5] [6] (./January report.aux)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-01-19>
+ ***********
+ ) 
+Here is how much of TeX's memory you used:
+ 1674 strings out of 467533
+ 25600 string characters out of 5423668
+ 459170 words of memory out of 5000000
+ 30628 multiletter control sequences out of 15000+600000
+ 630144 words of font info for 48 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 42i,7n,62p,918b,258s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb>
+Output written on "January report.pdf" (6 pages, 59334 bytes).
+PDF statistics:
+ 38 PDF objects out of 1000 (max. 8388607)
+ 23 compressed objects within 1 object stream
+ 0 named destinations out of 1000 (max. 500000)
+ 1 words of extra memory for PDF output out of 10000 (max. 10000000)
+
