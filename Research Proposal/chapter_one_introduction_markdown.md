@@ -40,12 +40,12 @@ Geographically, most FL implementation studies originate from high‑income coun
 
 ### 1.3.1 Main Objective
 
-To develop and evaluate a secure, resource‑efficient, and personalised federated learning framework that enhances early Mpox case detection while preserving data privacy across distributed health systems.
+To design, enhance and evaluate a secure, resource‑efficient, and personalised federated learning framework that enhances early Mpox case detection while preserving data privacy across distributed health systems.
 
 ### 1.3.2 Specific Objectives
 
 - Identify and characterise epidemiological surveillance data sources that provide a holistic public‑health view.
-- Develop a privacy‑preserving federated learning architecture for secure, cost‑efficient, decentralised modelling across heterogeneous data sources.
+- Design and enhance a privacy‑preserving federated learning architecture for secure, cost‑efficient, decentralised modelling across heterogeneous data sources.
 - Deploy, test, and evaluate model performance in terms of disease insight generation, security, and resource use.
 - Apply and validate the system in a real‑world surveillance context.
 
@@ -54,7 +54,7 @@ To develop and evaluate a secure, resource‑efficient, and personalised federat
 ## 1.4 Research Questions
 
 1. How can heterogeneous Mpox and epidemic‑prone data streams in Uganda be identified, mapped, and structured for harmonised, privacy‑preserving analytics?
-2. How can secure federated recurrent neural networks be developed to learn from harmonised Ugandan health data while preserving site‑level privacy?
+2. How can secure federated recurrent neural networks be designed to learn from harmonised Ugandan health data while preserving site‑level privacy?
 3. What is the comparative performance of federated versus centralised approaches for outbreak prediction in Uganda?
 4. How can an OMOP‑based federated predictive analytics solution be deployed within routine public‑health workflows?
 
@@ -62,10 +62,10 @@ To develop and evaluate a secure, resource‑efficient, and personalised federat
 
 ## 1.5 Hypotheses
 
-- ETL‑driven identification and structured characterisation of epidemiological data using OMOP CDM significantly enhances federated model quality and interoperability.
-- Locally trained RNN models using harmonised data improve performance and privacy in federated systems.
-- Federated aggregation can outperform centralised models in accuracy, privacy preservation, and computational efficiency.
-- Harmonised multi‑source data in federated systems improves early outbreak prediction and health‑resource planning.
+1. ETL‑driven identification and structured characterisation of epidemiological data using OMOP CDM significantly enhances federated model quality and interoperability.
+2. Locally trained RNN models using harmonised data improve performance and privacy in federated systems.
+3. Federated aggregation can outperform centralised models in accuracy, privacy preservation, and computational efficiency.
+4. Harmonised multi‑source data in federated systems improves early outbreak prediction and health‑resource planning.
 
 ---
 
@@ -79,10 +79,10 @@ At the policy level, the framework strengthens regulatory compliance and inter�
 
 ## 1.7 Limitations of the Study
 
-The study is limited to electronically available epidemiological Mpox data from platforms such as eIDSR, Go.Data, and RDS in Uganda.
+The study is limited to electronically available epidemiological Mpox data from platforms such as eIDSR, Go.Data, RDS, mobility data from telecom companies, climate and weather data in Uganda.
 
 ---
 
 ## 1.8 Scope of the Study
 
-The study focuses on clinical, surveillance, and laboratory Mpox data for federated model design, training, and evaluation. It covers 50% of districts reporting cases and engages stakeholders from health facilities and the Ministry of Health. Data from suspected and confirmed cases over the past two years will be used for model training across local servers.
+The study focuses on clinical, surveillance, laboratory Mpox data, mobility, and meteorology data for federated model design, training, and evaluation. It covers all districts reporting Mpox cases and engage stakeholders from health facilities and the Ministry of Health. Data from suspected and confirmed cases over the past (2021 - 2025) five years will be used for model training across local servers.
