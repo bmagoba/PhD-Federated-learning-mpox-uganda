@@ -14,15 +14,18 @@ Final versions after corrections:
 
 
 ### Important Reference documents
-PhD Plan - Year one: https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/blob/main/PhD%20Training%20Plan%20updated%20-%2026-11-2025.markdown
 
-Research Protocol: https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/blob/main/Research%20Protocol.tex
+[PhD Plan - Year one](https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/blob/main/PhD%20Training%20Plan%20updated%20-%2026-11-2025.markdown)
 
-OHDSI book: https://ohdsi.github.io/TheBookOfOhdsi/
+[Research Protocol](https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/blob/main/Research%20Protocol.tex)
 
-[OHDSI Tutorials] https://www.ohdsi.org/tutorials/?utm_source=chatgpt.com 
+[OHDSI book](https://ohdsi.github.io/TheBookOfOhdsi/)
 
-EHDEN reading materials: https://academy.ehden.eu/my/
+[OHDSI Tutorials](https://www.ohdsi.org/tutorials/?utm_source=chatgpt.com)
+
+[OMOP Vocabularies](https://athena.ohdsi.org/search-terms/terms?page=1&pageSize=15&query=)
+
+[EHDEN reading materials](https://academy.ehden.eu/my/)
 
 Proposal Contents:
 
