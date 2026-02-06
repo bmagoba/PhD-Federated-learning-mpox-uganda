@@ -20,6 +20,8 @@ Research Protocol: https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda
 
 OHDSI book: https://ohdsi.github.io/TheBookOfOhdsi/
 
+[OHDSI Tutorials] https://www.ohdsi.org/tutorials/?utm_source=chatgpt.com 
+
 EHDEN reading materials: https://academy.ehden.eu/my/
 
 Proposal Contents:
