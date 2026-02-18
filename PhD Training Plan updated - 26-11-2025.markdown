@@ -216,7 +216,7 @@ The training plan below is for the first 12 months of the course:
 +---------+---------------------+------------+----------+-------------+
 |         | Attend the second   |            |          |             |
 |         | mandatory course on |            |          |             |
-|         | Scientific          |            |          |             |
+|18 - 22  | Scientific          |            |          |             |
 |         | communication at    |            |          |             |
 |         | the University of   |            |          |             |
 |         | Rwanda.             |            |          |             |
@@ -329,7 +329,15 @@ The training plan below is for the first 12 months of the course:
 | ptember | chapter one         | one        |          |             |
 |         |                     | drafted    |          |             |
 +---------+---------------------+------------+----------+-------------+
-
+| October | Africa Tech Health  |            |          |             |
+|         |  Summit             | Abstract   |          |             |
+|         |                     | submitted  |          |             |
+|         |                     | and accepted          |             |
+|         |                     | for oral   |          |             |
+|         |                     | presentation          |             |             
+|         |                     |            |          |             |
+|         |                     |            |          |             |
++---------+---------------------+------------+----------+-------------+
 ### 
 
 **Conferences**
@@ -345,3 +353,5 @@ The training plan below is for the first 12 months of the course:
     intelligence) -- Proposed for 2026 after model design
 
 -   OHDSI Symposiums
+
+- Africa-Tech Health Summit - Kigali - 30th September - 2nd October 2026
