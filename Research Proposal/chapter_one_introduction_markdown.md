@@ -46,7 +46,7 @@ To design, enhance and evaluate a secure, resource‑efficient, and personalised
 
 - Identify and characterise epidemiological surveillance data sources that provide a holistic public‑health view.
 - Design and enhance a privacy‑preserving federated learning architecture for secure, cost‑efficient, decentralised modelling across heterogeneous data sources.
-- Deploy, test, and evaluate model performance in terms of disease insight generation, security, and resource use.
+- Deploy, test, and evaluate model performance in terms of disease insight generation, security, and resource use, and investigate the challenges and opportunities of the application of FL to centralized approaches
 - Apply and validate the system in a real‑world surveillance context.
 
 ---
@@ -55,7 +55,7 @@ To design, enhance and evaluate a secure, resource‑efficient, and personalised
 
 1. How can heterogeneous Mpox and epidemic‑prone data streams in Uganda be identified, mapped, and structured for harmonised, privacy‑preserving analytics?
 2. How can secure federated recurrent neural networks be designed to learn from harmonised Ugandan health data while preserving site‑level privacy?
-3. What is the comparative performance of federated versus centralised approaches for outbreak prediction in Uganda?
+3. What is the performance of federated approaches for outbreak prediction in Uganda, what are the challenges and opportunities for the application of FL to Centralized approaches?
 4. How can an OMOP‑based federated predictive analytics solution be deployed within routine public‑health workflows?
 
 ---
@@ -64,7 +64,7 @@ To design, enhance and evaluate a secure, resource‑efficient, and personalised
 
 1. ETL‑driven identification and structured characterisation of epidemiological data using OMOP CDM significantly enhances federated model quality and interoperability.
 2. Locally trained RNN models using harmonised data improve performance and privacy in federated systems.
-3. Federated aggregation can outperform centralised models in accuracy, privacy preservation, and computational efficiency.
+3. Federated machine learning model achieves comparable predictive performance to centralized while preserving privacy and governance policies.
 4. Harmonised multi‑source data in federated systems improves early outbreak prediction and health‑resource planning.
 
 ---
@@ -80,6 +80,7 @@ At the policy level, the framework strengthens regulatory compliance and inter�
 ## 1.7 Limitations of the Study
 
 The study is limited to electronically available epidemiological Mpox data from platforms such as eIDSR, Go.Data, RDS, mobility data from telecom companies, climate and weather data in Uganda.
+Mobility data will be limited to movements of phone operators from one tower to another
 
 ---
 
