@@ -32,7 +32,8 @@ Proposal Contents:
 
 * [Chapter One: Introduction](https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/commit/7b9f99d4cd7ed9dcfbb9d932fedbe84c1d1d6be3)
 
-* Chapter Two: Literature Review
+* [Chapter Two: Literature Review](https://docs.google.com/document/d/18V6ZFYioRrYzT1I_dOGny7JEpizUTSYI82rRWYwRFYM/edit?tab=t.0#heading=h.5rptea2w1hj)
+
 * Chapter Three: Methodology
 * Chapter Four: Workplan and Budget
 
