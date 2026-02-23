@@ -16,7 +16,7 @@ Final versions after corrections:
 
 ### Important Reference documents
 
-[PhD Plan - Year one](https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/blob/main/PhD%20Training%20Plan%20updated%20-%2026-11-2025.markdown)
+[PhD Plan - Year one](https://docs.google.com/document/d/1x67kGlj0ikl_ynUOT6BRL7cUDRhFD6lN/edit)
 
 [Research Protocol](https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/blob/main/Research%20Protocol.tex)
 
