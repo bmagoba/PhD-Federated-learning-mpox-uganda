@@ -7,7 +7,7 @@ Current Status: Writing Research Protocol, Proposal and Manuscript
 
 ### Structure
 
-Living versions: [PhD Framework - Research Topics and Sub-topics](https://docs.google.com/spreadsheets/d/1m1f7xzUVkOzh_grFmTQp5fFYa6k34J4y/edit?gid=1495737408#gid=1495737408) - Subject to ongoing changes and updates
+Living versions: [PhD Framework - Research Topics and Sub-topics](https://docs.google.com/spreadsheets/d/1N4attfgvK2nSNPpbhPbZfItmN7IJCnIz7MIIyZx9c8c/edit?gid=1236138253#gid=1236138253) - Subject to ongoing changes and updates
 
 Submitted versions:
 
