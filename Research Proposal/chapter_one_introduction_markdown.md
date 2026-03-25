@@ -40,23 +40,24 @@ Geographically, most FL implementation studies originate from high‑income coun
 
 ### 1.3.1 Main Objective
 
-To design, enhance and evaluate a secure, resource‑efficient, and personalised federated learning framework that enhances early Mpox case detection while preserving data privacy across distributed health systems.
+To design, optimize, and evaluate a secure, resource-efficient, and personalized federated learning framework that improves early Mpox case detection while preserving data privacy across distributed health systems.
+
 
 ### 1.3.2 Specific Objectives
 
-- Identify and characterise epidemiological surveillance data sources that provide a holistic public‑health view.
-- Design and enhance a privacy‑preserving federated learning architecture for secure, cost‑efficient, decentralised modelling across heterogeneous data sources.
-- Deploy, test, and evaluate model performance in terms of disease insight generation, security, and resource use, and investigate the challenges and opportunities of the application of FL to centralized approaches
-- Apply and validate the system in a real‑world surveillance context.
+1. To standardize and characterize heterogeneous data using OMOP CDM, assess quality with defined metrics, and support federated learning implementation.
+2. To design and optimize a hybrid privacy-preserving federated architecture that supports secure and decentralized modelling on heterogeneous data.
+3. To implement and evaluate a federated learning model on 5-year Mpox data​.
+
 
 ---
 
 ## 1.4 Research Questions
 
-1. How can heterogeneous Mpox and epidemic‑prone data streams in Uganda be identified, mapped, and structured for harmonised, privacy‑preserving analytics?
-2. How can secure federated recurrent neural networks be designed to learn from harmonised Ugandan health data while preserving site‑level privacy?
-3. What is the performance of federated approaches for outbreak prediction in Uganda, what are the challenges and opportunities for the application of FL to Centralized approaches?
-4. How can an OMOP‑based federated predictive analytics solution be deployed within routine public‑health workflows?
+1. How can heterogeneous data sources be standardized using OMOP CDM, and how can it be suitable for federated learning?
+2. How can a secure federated RNN be designed and optimized to learn from heterogeneous data?
+3. How effective is the federated learning model on Mpox data?
+
 
 ---
 
@@ -79,11 +80,13 @@ At the policy level, the framework strengthens regulatory compliance and inter�
 
 ## 1.7 Limitations of the Study
 
-The study is limited to electronically available epidemiological Mpox data from platforms such as eIDSR, Go.Data, RDS, mobility data from telecom companies, climate and weather data in Uganda.
-Mobility data will be limited to movements of phone operators from one tower to another
+This study will be limited to epidemiological Mpox data collected electronically and available on digital platforms such as the electronic Integrated Disease Surveillance and Response (eIDSR), Go.Data, Results Dispatch System (RDS), and electronic Health records running on the e-Afya system in Uganda. 
 
 ---
 
 ## 1.8 Scope of the Study
 
-The study focuses on clinical, surveillance, laboratory Mpox data, mobility, and meteorology data for federated model design, training, and evaluation. It covers all districts reporting Mpox cases and engage stakeholders from health facilities and the Ministry of Health. Data from suspected and confirmed cases over the past (2021 - 2025) five years will be used for model training across local servers.
+The study scope will be categorized into content, geographic, and period. The study will focus on Mpox data sources, including clinical, surveillance, and laboratory data, for model design, training, and evaluation. The model focus will be on federated learning models combined with OMOP standards and the application of implementation science frameworks, with a comparison to centralized models at the evaluation stage.
+
+The study will focus on epidemiology and laboratory Mpox data in Uganda, engaging key stakeholders from selected health facilities and the Ministry of Health programs at all levels of the health system.
+Mpox data on suspected and confirmed cases from the past 5 years will be used to train the model on local servers.
