@@ -1,19 +1,24 @@
 <p align="center">
 UNIVERSITY OF RWANDA
-
+<p align="center">
 AFRICAN CENTRE OF EXCELLENCE FOR DATA SCIENCE (ACE-DS)
 COLLEGE OF BUSINESS AND ECONOMICS
-
+<p align="center">
 SUBMISSION OF PROPOSAL ON
 PRIVACY-PRESERVING FEDERATED LEARNING ON HARMONIZED MULTI-SOURCE DATA FOR IMPROVED MPOX DISEASE SURVEILLANCE AND RESPONSE IN UGANDA
-
+<p align="center">
 AS PARTIAL FULFILLMENT OF
-
+<p align="center">
 DOCTOR OF Philosophy (PhD) by Research in Data Science in Data Mining
-
+<p align="center">
 BY
-
+<p align="center">
 MAGOBA BRIDGET
 Reg.No. 225043716
 
+</p>
+</p>
+</p>
+</p>
+</p>
 </p>
