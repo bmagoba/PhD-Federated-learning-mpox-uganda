@@ -16,6 +16,8 @@ Final versions after corrections:
 
 ### Important Reference documents
 
+[Individual Development Plan](https://docs.google.com/document/d/1YLj32c1VQDkrLz_1yOmjJDf7POr4K5xW/edit)
+
 [PhD Plan - Year one](https://docs.google.com/document/d/1x67kGlj0ikl_ynUOT6BRL7cUDRhFD6lN/edit)
 
 [Research Protocol](https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/blob/main/Research%20Protocol.tex)
