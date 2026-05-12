@@ -28,6 +28,8 @@ Final versions after corrections:
 
 [EHDEN reading materials](https://academy.ehden.eu/my/)
 
+[Atlas Tutorials](https://www.youtube.com/watch?v=dr9FhEkf04o&list=PLpzbqK7kvfeUXjgnpNMFoff3PDOwv61lZ)
+
 [Research Methods Course materials](https://drive.google.com/drive/folders/1JZXqt2fEnoetllps5UfrfWcald54WmyG?usp=drive_link)
 
 [Academic Writing Course materials](https://drive.google.com/drive/folders/198jRoZirx15g1T3tUvxQiN2ibWYHCknR?usp=drive_link)
