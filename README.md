@@ -9,6 +9,9 @@ Current Status: Writing Research Protocol, Proposal and Manuscript
 
 Living versions: [PhD Framework - Research Topics and Sub-topics](https://docs.google.com/spreadsheets/d/1N4attfgvK2nSNPpbhPbZfItmN7IJCnIz7MIIyZx9c8c/edit?gid=1236138253#gid=1236138253) - Subject to ongoing changes and updates
 
+Draft complete versions:
+[Research Proposal](https://docs.google.com/document/d/1mnoy9n8cHxlplXN7QsGVsGy9g4pKDeSiuAJcggkVE30/edit?tab=t.0)
+
 Submitted versions:
 
 Final versions after corrections:
@@ -44,6 +47,4 @@ Proposal Contents:
 
 * [Chapter Three: Methodology](https://docs.google.com/document/d/1eqcAOoqhP9AAVK9dwNsxfcl3JnBvjDEFMgosEkD0fv4/edit?tab=t.0)
 
-* Chapter Four: Workplan and Budget
-
-
+* [Chapter Four: Workplan and Budget](https://docs.google.com/spreadsheets/d/1DG2V3IzFEiZGoiWbo-a1Ds1no5e69-IrEeRAhkHix-A/edit?gid=673876555#gid=673876555)
