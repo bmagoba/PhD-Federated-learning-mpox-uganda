@@ -14,7 +14,8 @@ Draft complete versions:
 
 Submitted versions: [Research Proposal](https://docs.google.com/document/d/1WhAjZISBKBO6Vir7uWpJlAhxjrptyb0PajwNtZ99owU/edit?tab=t.0#heading=h.kpf6e8eh9hf9)
 
-Final versions after corrections:
+Final versions after corrections:[Research Proposal]
+(https://docs.google.com/document/d/1EPri5YBWu7_O-0HmirBeKYXFF0M-qYrF/edit)
 
 
 ### Important Reference documents
