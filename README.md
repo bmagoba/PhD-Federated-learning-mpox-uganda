@@ -11,7 +11,9 @@ Living versions: [PhD Framework - Research Topics and Sub-topics](https://docs.g
 
 Draft complete versions:
 [Research Proposal](https://docs.google.com/document/d/1mnoy9n8cHxlplXN7QsGVsGy9g4pKDeSiuAJcggkVE30/edit?tab=t.0)
+
 [Protocol Manuscript Draft One](https://docs.google.com/document/d/1pbTA2UULeUvYNsstAEtAR0N17QrEeySyeT-o3WkfWVM/edit?tab=t.0)
+
 [Protocol Manuscript Pre-final draft](https://docs.google.com/document/d/1Exlvto0R6cAV5sUTCma1IZDCTsby7GhQ_rs4-6PMEHI/edit?tab=t.0)
 
 Submitted versions: [Research Proposal](https://docs.google.com/document/d/1WhAjZISBKBO6Vir7uWpJlAhxjrptyb0PajwNtZ99owU/edit?tab=t.0#heading=h.kpf6e8eh9hf9)
