@@ -8,23 +8,27 @@ Current Status: Writing Research Protocol, completing protocol manuscript, and d
 ### Structure
 
 Living versions:
+
  [PhD Framework - Research Topics and Sub-topics](https://docs.google.com/spreadsheets/d/1MqVntIhsJ3LqtGKBYppwhHWOfKQ_ISbn03eybLU9H90/edit?gid=1042447459#gid=1042447459) - Subject to ongoing changes and updates
 
 Draft complete versions:
+
 [Research Proposal](https://docs.google.com/document/d/1mnoy9n8cHxlplXN7QsGVsGy9g4pKDeSiuAJcggkVE30/edit?tab=t.0)
 
 [Protocol Manuscript Draft One](https://docs.google.com/document/d/1pbTA2UULeUvYNsstAEtAR0N17QrEeySyeT-o3WkfWVM/edit?tab=t.0)
 
 [Protocol Manuscript Pre-final draft](https://docs.google.com/document/d/1Exlvto0R6cAV5sUTCma1IZDCTsby7GhQ_rs4-6PMEHI/edit?tab=t.0)
 
-Submitted versions: 
+Submitted versions:
+
 [Research Proposal](https://docs.google.com/document/d/1WhAjZISBKBO6Vir7uWpJlAhxjrptyb0PajwNtZ99owU/edit?tab=t.0#heading=h.kpf6e8eh9hf9)
 
 [Abstract to Mpox Symposium](https://docs.google.com/document/d/1vDvpV_QUzsU9GWyICb6K8NJE-mxpkqtC4VAXwAatszc/edit?tab=t.0)
 
 [Abstract to CPHIA](https://docs.google.com/document/d/1cm5KC_a2KMAxdfpcy_VucTkDOepM4c1656OlkFZLo0s/edit?tab=t.0)
 
-Final versions after corrections: 
+Final versions after corrections:
+ 
 [Research Proposal](https://docs.google.com/document/d/1EPri5YBWu7_O-0HmirBeKYXFF0M-qYrF/edit)
 
 
