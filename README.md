@@ -18,6 +18,10 @@ Draft complete versions:
 
 Submitted versions: [Research Proposal](https://docs.google.com/document/d/1WhAjZISBKBO6Vir7uWpJlAhxjrptyb0PajwNtZ99owU/edit?tab=t.0#heading=h.kpf6e8eh9hf9)
 
+[Abstract to Mpox Symposium](https://docs.google.com/document/d/1vDvpV_QUzsU9GWyICb6K8NJE-mxpkqtC4VAXwAatszc/edit?tab=t.0)
+
+[Abstract to CPHIA](https://docs.google.com/document/d/1cm5KC_a2KMAxdfpcy_VucTkDOepM4c1656OlkFZLo0s/edit?tab=t.0)
+
 Final versions after corrections: [Research Proposal](https://docs.google.com/document/d/1EPri5YBWu7_O-0HmirBeKYXFF0M-qYrF/edit)
 
 
