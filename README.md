@@ -36,7 +36,9 @@ Final versions after corrections:
 
 [Individual Development Plan](https://docs.google.com/document/d/1YLj32c1VQDkrLz_1yOmjJDf7POr4K5xW/edit)
 
-[PhD Plan - Year one](https://docs.google.com/document/d/1x67kGlj0ikl_ynUOT6BRL7cUDRhFD6lN/edit)
+[PhD Plan - Year one](https://docs.google.com/document/d/1t1DAWKMMyms3g4OnbGV9naW3hj9hdGVQ/edit)
+
+[PhD Plan - Year Two](https://docs.google.com/document/d/1x67kGlj0ikl_ynUOT6BRL7cUDRhFD6lN/edit)
 
 [Research Protocol](https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/blob/main/Research%20Protocol.tex)
 
