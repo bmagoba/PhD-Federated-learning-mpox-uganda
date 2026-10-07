@@ -3,7 +3,7 @@
 This is my PhD progress structure from inception to viva, conducted from October 2025 to December 2029 at the University of Rwanda and [Uganda National Institute of Public Health](https://uniph.go.ug) supported by the [BRIDGE NETWORK](https://bridge-network.eu/)
 My research is about Federated learning on harmonized Mpox and other epidemic-prone diseases in Uganda health systems. 
 
-Current Status: Writing Research Protocol, completing protocol manuscript, and data discovery
+Current Status: Exploratory data Analysis, dataset characterization and Profiling
 
 ### Structure
 
