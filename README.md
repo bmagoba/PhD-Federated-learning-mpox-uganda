@@ -65,3 +65,24 @@ Proposal Contents:
 * [Chapter Three: Methodology](https://docs.google.com/document/d/1eqcAOoqhP9AAVK9dwNsxfcl3JnBvjDEFMgosEkD0fv4/edit?tab=t.0)
 
 * [Chapter Four: Workplan and Budget](https://docs.google.com/spreadsheets/d/1DG2V3IzFEiZGoiWbo-a1Ds1no5e69-IrEeRAhkHix-A/edit?gid=673876555#gid=673876555)
+
+
+Thesis Contents:
+
+[Attachments: Acknowledgements, declaration, dedication]
+
+[Abstract]
+
+[List of published and under review articles]
+
+[Chapter One: Introduction]
+
+[Chapter Two: Literature Review]
+
+[Chapter Three: Methodology]
+
+[Chapter Four: Presentation of results ]
+
+[Chapter Five: Discussion of Findings]
+
+[Chapter Six: Future Directions and Conclusions]
