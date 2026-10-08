@@ -56,6 +56,11 @@ Final versions after corrections:
 
 [Academic Writing Course materials](https://drive.google.com/drive/folders/198jRoZirx15g1T3tUvxQiN2ibWYHCknR?usp=drive_link)
 
+[Good Clinical Ethical Practises materials](https://drive.google.com/drive/folders/1ErD9rv804ErWzCihGzallRmXjyEsYplF?usp=drive_link)
+
+[Epidemiology Biostatistics and Qualitative Analysis materials](https://drive.google.com/drive/folders/1fvfA_FjSjP6fa1mzLtFv05AThrJOHZuN?usp=drive_link)
+
+
 Proposal Contents:
 
 * [Chapter One: Introduction](https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/commit/7b9f99d4cd7ed9dcfbb9d932fedbe84c1d1d6be3)
