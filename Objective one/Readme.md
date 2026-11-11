@@ -2,6 +2,10 @@
 
 Characterize and harmonize clinical and contextual data using the OMOP CDM to support privacy-preserving federated learning in Uganda by December 2027.
 
+## Phase One
+
+# Stakeholder mapping
+
 ## Datasets Identified
 
 # Clinical
