@@ -31,7 +31,7 @@ Data inventory and access assessment is an initial stage of data preprocessing t
 7. Data dictionary available?
 8. Type of data - Patient-level or aggregate-level?
 
-## Output: Inventory and metadata catalogue_version1_11/11/2026
+## [Output: Inventory and metadata catalogue_version1_11/11/2026](https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/blob/main/Objective%20one/Data%20Preprocessing/Step%20A%20-%20Inventory%20data%20access%20assessment/Data%20Inventory%20and%20metadata%20catalogue_Version1_11112026.docx)
 
 # A. Data Profiling and Characterzation
 
