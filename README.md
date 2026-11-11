@@ -13,6 +13,8 @@ Living versions:
 
 Draft complete versions:
 
+[Research Protocol](https://docs.google.com/document/d/1zZGHFSbJlfrX551neXTlEidJKl2nd1sR/edit?usp=drive_link&ouid=116728894595024307099&rtpof=true&sd=true)
+
 [Research Proposal](https://docs.google.com/document/d/1mnoy9n8cHxlplXN7QsGVsGy9g4pKDeSiuAJcggkVE30/edit?tab=t.0)
 
 [Protocol Manuscript Draft One](https://docs.google.com/document/d/1pbTA2UULeUvYNsstAEtAR0N17QrEeySyeT-o3WkfWVM/edit?tab=t.0)
@@ -20,6 +22,8 @@ Draft complete versions:
 [Protocol Manuscript Pre-final draft](https://docs.google.com/document/d/1Exlvto0R6cAV5sUTCma1IZDCTsby7GhQ_rs4-6PMEHI/edit?tab=t.0)
 
 Submitted versions:
+
+[Research protocol](https://docs.google.com/document/d/1qbEPWKaVkKDZ-KPu7ZQ6xbJV-Bbb2-dt/edit?usp=drive_link&ouid=116728894595024307099&rtpof=true&sd=true)
 
 [Research Proposal](https://docs.google.com/document/d/1WhAjZISBKBO6Vir7uWpJlAhxjrptyb0PajwNtZ99owU/edit?tab=t.0#heading=h.kpf6e8eh9hf9)
 
@@ -61,7 +65,7 @@ Final versions after corrections:
 [Epidemiology Biostatistics and Qualitative Analysis materials](https://drive.google.com/drive/folders/1fvfA_FjSjP6fa1mzLtFv05AThrJOHZuN?usp=drive_link)
 
 
-Proposal Contents:
+Proposal Contents: Completed
 
 * [Chapter One: Introduction](https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/commit/7b9f99d4cd7ed9dcfbb9d932fedbe84c1d1d6be3)
 
