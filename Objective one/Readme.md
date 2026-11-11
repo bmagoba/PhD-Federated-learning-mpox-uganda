@@ -18,7 +18,7 @@ Characterize and harmonize clinical and contextual data using the OMOP CDM to su
 
 ## Proceedings
 
-# Data Inventory and Access assessment
+# A. Data Inventory and Access assessment
 
 Data inventory and access assessment is an initial stage of data preprocessing that involves identifying available data sources, understanding their characteristics, and assessing whether the data can be accessed and used for the intended analysis. It helps establish what data exist, where they are stored, who owns them, and whether they are suitable and accessible for the study. The table includes the structure below:
 
@@ -33,7 +33,7 @@ Data inventory and access assessment is an initial stage of data preprocessing t
 
 ## [Output: Inventory and metadata catalogue_version1_11/11/2026](https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/blob/main/Objective%20one/Data%20Preprocessing/Step%20A%20-%20Inventory%20data%20access%20assessment/Data%20Inventory%20and%20metadata%20catalogue_Version1_11112026.docx)
 
-# A. Data Profiling and Characterzation
+# B. Data Profiling and Characterzation
 
 This step establishes the structure, content and quality of each dataset before harmonisation. The following steps were followed for each dataset:
 
@@ -47,21 +47,21 @@ This step establishes the structure, content and quality of each dataset before 
 
 ## Output: Multisource data characterization and profiling report
 
-# B. Integration and Interoperability Assessment
+# C. Integration and Interoperability Assessment
 
 This step involves revieweing data dictionaries to determine linkage feasibility at individual, health facility, district or time-period level. A cross-source variable mapping matrix has been developed and accessed hereXXX
 
 ## Output: Data integration and interoperability feasibility assessment
 
-# C. OMOP CDM  mapping and ETL design
+# D. OMOP CDM  mapping and ETL design
 
 We shall use the OHDSI tools to develop mappings from the source datasets into the OMOP CDM. Tools include the WhiteRabbot for profiling the dataset, Rabbit-in-a-hat for semantic mapping and ETL specification, and USAGI + Athen for vocabulary mapping.
 
 ## Output: OMOP Source-to-target mapping specification (Scan reports, semantic mappings, ETL design, Vocabulary mappings) 
 
 
-# D. Implementation and harmonization
+# E. Implementation and harmonization
 
-# E. Data quality and validation
+# F. Data quality and validation
 
-# F. Federated Learning readiness
+# G. Federated Learning readiness
