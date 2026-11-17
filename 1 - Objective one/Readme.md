@@ -28,9 +28,7 @@ Characterize and harmonize clinical and contextual data using the OMOP CDM to su
 
 Data inventory and access assessment is an initial stage of data preprocessing that involves identifying available data sources, understanding their characteristics, and assessing whether the data can be accessed and used for the intended analysis. It helps establish what data exist, where they are stored, who owns them, and whether they are suitable and accessible for the study. The table includes the structure below:
 
-```
 1. Data Sources
-```
 2. Geographical coverage
 3. Periods covered
 4. Legal and source custodians
@@ -39,7 +37,7 @@ Data inventory and access assessment is an initial stage of data preprocessing t
 7. Data dictionary available?
 8. Type of data - Patient-level or aggregate-level?
 
-### [Output: Inventory and metadata catalogue_version1_11/11/2026](https://github.com/bmagoba/PhD-Federated-learning-mpox-uganda/blob/main/Objective%20one/Data%20Preprocessing/Step%20A%20-%20Inventory%20data%20access%20assessment/Data%20Inventory%20and%20metadata%20catalogue_Version1_11112026.docx)
+### [Output: Inventory and metadata catalogue_version1_11/11/2026](https://docs.google.com/document/d/1US_lDFEg7ChwfbFXRlF1laGs8kyQnyO1/edit?usp=drive_link&ouid=116728894595024307099&rtpof=true&sd=true)
 
 ## B. Data Profiling and Characterzation
 

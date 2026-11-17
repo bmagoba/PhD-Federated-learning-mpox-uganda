@@ -1,0 +1,69 @@
+variable,n_total,n_missing,n_nonmissing,pct_missing
+v3: Case Type,4169,4169,0,100
+EPID Number,4169,4169,0,100
+"COVID_If quarantine, where",4169,4169,0,100
+v3: Has the patient had close contact  with a person with acute respiratory infection in the 14 days prior to symptom onset?,4169,4169,0,100
+"v3: Attended event, got contact with someone with symptoms at the event",4169,4169,0,100
+v3: Date of death,4169,4169,0,100
+"If Female, pregnancy status?",4169,4167,2,99.95
+Lactating,4169,4167,2,99.95
+Notified by,4169,4167,2,99.95
+v3: Type of Person Test,4169,4164,5,99.88
+Where sample is collected,4169,4162,7,99.83
+Age (days),4169,4158,11,99.74
+Passport Number / NIN,4169,4146,23,99.45
+v3: Breastfeeding,4169,4146,23,99.45
+Barcode No,4169,4103,66,98.42
+Age (months),4169,4029,140,96.64
+v3: Underlying Condition - Other,4169,3988,181,95.66
+v3: Contact by touching or cleaning clothes or other objects of the known case/person with similar symptoms,4169,3986,183,95.61
+"v3: Contact in the same room or house, ate or shared a bed with the known case/person with similar symptoms",4169,3952,217,94.79
+Next of kin name,4169,3777,392,90.6
+Occupation,4169,3721,448,89.25
+v3: Type of Contact Mpox,4169,3674,495,88.13
+Date of Birth (if known),4169,3608,561,86.54
+Was the death related to Mpox?,4169,3388,781,81.27
+v3: Has this case previously been diagnosed with Mpox?,4169,3313,856,79.47
+v3: Exposure setting,4169,3267,902,78.36
+v3: New sexual partner/multiple partners 21 days prior to symptom onset,4169,3253,916,78.03
+v3: Liver Damage (Dysfunction),4169,3237,932,77.64
+v3: Sexual Exposure,4169,3041,1128,72.94
+v3: Lymphadenopathy,4169,2893,1276,69.39
+v3: Has the patient had contact with a probable or confirmed case in the 14 days prior to symptom onset?,4169,2860,1309,68.6
+"v3: Did the patient have direct contact (hunt, touch, eat) with animals or uncooked meat before becoming ill?",4169,2740,1429,65.72
+v3: Has the case been vaccinated,4169,2729,1440,65.46
+v3: Chest pain,4169,2699,1470,64.74
+v3: Diarrhea,4169,2697,1472,64.69
+v3: Joint pain,4169,2666,1503,63.95
+v3: Difficulty swallowing,4169,2659,1510,63.78
+v3: Pain behind eyes/sensitive to light,4169,2636,1533,63.23
+v3: Vomiting/nausea,4169,2584,1585,61.98
+v3: Muscle pain,4169,2578,1591,61.84
+Chills,4169,2472,1697,59.29
+v3: Intense fatigue/general weakness,4169,2414,1755,57.9
+v3: Sore throat,4169,2359,1810,56.58
+v3: Underlying conditions and comorbidity,4169,2352,1817,56.42
+v3: Headache,4169,2271,1898,54.47
+COVID_Has the patient travelled in the 14 days prior to symptom onset?,4169,2270,1899,54.45
+Interview date,4169,2268,1901,54.4
+COVID_Occupation,4169,2042,2127,48.98
+v3: Case phone number,4169,1970,2199,47.25
+v3: Fever,4169,1852,2317,44.42
+Date of symptoms onset,4169,1833,2336,43.97
+Next of Kin Contact,4169,1753,2416,42.05
+v3: Patient has symptoms?,4169,1654,2515,39.67
+Parish,4169,805,3364,19.31
+Source of Alerts,4169,742,3427,17.8
+v3: Action Taken,4169,624,3545,14.97
+District and Subcounty,4169,544,3625,13.05
+Age (yrs),4169,372,3797,8.92
+Village,4169,350,3819,8.4
+Nationality,4169,331,3838,7.94
+Gender,4169,81,4088,1.94
+Status at notification,4169,6,4163,0.14
+District Case ID,4169,4,4165,0.1
+Local CaseID/LabNo./PatientNo.,4169,3,4166,0.07
+Organisation unit name,4169,0,4169,0
+Suspected Disease/Condition,4169,0,4169,0
+V3: Type of Event,4169,0,4169,0
+Date of Notification,4169,0,4169,0
