@@ -6,11 +6,9 @@ Characterize and harmonize clinical and contextual data using the OMOP CDM to su
 
 ## [Stakeholder mapping](https://docs.google.com/document/d/1oxV2ze7wp7lxZx09-XW2LiRigujlkC_u/edit#heading=h.ek9b93g1118t)
 
-# Phase Two
-
 ## Datasets Identified
 
-### Clinical
+### [Clinical](https://drive.google.com/drive/folders/17HLTy5LckbbQ7FoBahuzdBhHQOGs3agI?usp=drive_link)
 
 1. Go.Data - Cases
 2. Go.Data - Contacts
@@ -62,6 +60,8 @@ This step involves revieweing data dictionaries to determine linkage feasibility
 ### [Output: Linkage Assessment report](https://docs.google.com/document/d/1-gPYctw7LCuU1Zmf4lctQjyr-_sCaYtv/edit#heading=h.ks6eos2jxgix)
 
 Data integration and interoperability feasibility assessment
+
+# Phase Two
 
 ## D. OMOP CDM  mapping and ETL design
 
