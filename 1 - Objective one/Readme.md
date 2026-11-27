@@ -4,7 +4,7 @@ Characterize and harmonize clinical and contextual data using the OMOP CDM to su
 
 # Phase One
 
-## Stakeholder mapping
+## [Stakeholder mapping](https://docs.google.com/document/d/1oxV2ze7wp7lxZx09-XW2LiRigujlkC_u/edit#heading=h.ek9b93g1118t)
 
 # Phase Two
 
@@ -51,13 +51,17 @@ This step establishes the structure, content and quality of each dataset before 
 6. Geographic characteristics: District names, administrative codes and spatial resolution.
 7. Semantic characteristics: Whether similar variables have equivalent clinical or epidemiological meanings.
 
-### Output: Multisource data characterization and profiling report
+### [Output: Multisource data profiling report](https://docs.google.com/document/d/1v4iNkWwnBOw1JGaA2Wt5Hg8l9-eTUxAr/edit#heading=h.8htwvnl6zn8p)
+
+### [Outout: Multisource data characterisation report](https://docs.google.com/document/d/1mB6neCJOo5L0ZzhzIlNUHJPiOoJNFDgv/edit?rtpof=true&tab=t.0)
 
 ## C. Integration and Interoperability Assessment
 
 This step involves revieweing data dictionaries to determine linkage feasibility at individual, health facility, district or time-period level. A cross-source variable mapping matrix has been developed and accessed hereXXX
 
-### Output: Data integration and interoperability feasibility assessment
+### [Output: Linkage Assessment report](https://docs.google.com/document/d/1-gPYctw7LCuU1Zmf4lctQjyr-_sCaYtv/edit#heading=h.ks6eos2jxgix)
+
+Data integration and interoperability feasibility assessment
 
 ## D. OMOP CDM  mapping and ETL design
 
